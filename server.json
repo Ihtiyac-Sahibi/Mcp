@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "com.ihtiyacsahibi/mcp",
+  "name": "io.github.Ihtiyac-Sahibi/mcp",
   "title": "İhtiyaç Sahibi",
-  "description": "Read-only, Zero-PII (KVKK Article 9 compliant) Remote MCP server for searching free community-shared items on ihtiyacsahibi.com in Turkey.",
+  "description": "Read-only, zero-PII Remote MCP server for free shared items on ihtiyacsahibi.com (TR).",
   "websiteUrl": "https://ihtiyacsahibi.com",
   "repository": {
     "url": "https://github.com/Ihtiyac-Sahibi/mcp",
