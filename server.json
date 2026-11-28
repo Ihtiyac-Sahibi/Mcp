@@ -4,11 +4,20 @@
   "title": "İhtiyaç Sahibi",
   "description": "Read-only, zero-PII Remote MCP server for free shared items on ihtiyacsahibi.com (TR).",
   "websiteUrl": "https://ihtiyacsahibi.com",
+  "icons": [
+    {
+      "src": "https://ihtiyacsahibi.com/icons/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/Ihtiyac-Sahibi/mcp",
     "source": "github"
   },
-  "version": "1.0.0",
+  "version": "1.0.1",
   "remotes": [
     {
       "type": "streamable-http",
