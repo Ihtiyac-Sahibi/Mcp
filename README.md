@@ -50,7 +50,14 @@ All tools declare `readOnlyHint: true`, `destructiveHint: false`, `idempotentHin
 1. Enable Developer Mode / Connectors in ChatGPT settings.
 2. Add a custom MCP server with URL `https://mcp.ihtiyacsahibi.com/mcp` (No Authentication).
 
-### Cursor / Windsurf / VS Code / Antigravity / Gemini CLI
+### Gemini CLI
+Install directly as a Gemini CLI extension:
+
+```sh
+gemini extensions install https://github.com/Ihtiyac-Sahibi/Mcp
+```
+
+### Cursor / Windsurf / VS Code / Antigravity
 Add the following entry to your `mcpServers` configuration:
 
 ```json

@@ -1,0 +1,11 @@
+{
+  "name": "ihtiyacsahibi",
+  "version": "1.0.0",
+  "description": "Search free, community-shared items across Turkey on ihtiyacsahibi.com (read-only, KVKK Article 9 zero-PII Remote MCP server).",
+  "mcpServers": {
+    "ihtiyacsahibi": {
+      "httpUrl": "https://mcp.ihtiyacsahibi.com/mcp",
+      "timeout": 15000
+    }
+  }
+}
